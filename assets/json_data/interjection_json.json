@@ -1,0 +1,53 @@
+{
+  "title": "Interjections",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is an Interjection?",
+      "description": "An interjection is a word or phrase used to express strong emotion or sudden feeling. Interjection (আবেগসূচক অব্যয়) হলো এমন শব্দ বা বাক্যাংশ যা হঠাৎ কোনো আবেগ, আনন্দ, দুঃখ, বিস্ময় বা রাগ প্রকাশ করে।",
+      "examples": "Wow! What a beautiful view!\nOh! I forgot my keys.\nHey! Don’t touch that.\nAlas! He is no more.\nHurrah! We won the match!"
+    },
+    {
+      "id": 2,
+      "title": "Interjections of Joy",
+      "description": "These express happiness, pleasure, or excitement. যে Interjection আনন্দ বা খুশি প্রকাশ করে, তাকে Interjection of Joy বলা হয়।",
+      "examples": "Hurrah! We have passed the exam.\nWow! That’s amazing.\nYay! It’s finally Friday."
+    },
+    {
+      "id": 3,
+      "title": "Interjections of Sorrow",
+      "description": "These express sadness, pity, or grief. যে Interjection দুঃখ বা করুণা প্রকাশ করে, তাকে Interjection of Sorrow বলা হয়।",
+      "examples": "Alas! His father is dead.\nOh no! I broke the glass.\nAh! Poor child."
+    },
+    {
+      "id": 4,
+      "title": "Interjections of Surprise",
+      "description": "These express astonishment or shock. যে Interjection বিস্ময় প্রকাশ করে, তাকে Interjection of Surprise বলা হয়।",
+      "examples": "Oh! You are here already!\nWhat! You did this alone?\nWow! That’s incredible."
+    },
+    {
+      "id": 5,
+      "title": "Interjections of Greeting",
+      "description": "These are used to greet or welcome someone. যে Interjection অভিবাদন বা সম্ভাষণের জন্য ব্যবহৃত হয়, তাকে Interjection of Greeting বলা হয়।",
+      "examples": "Hello! How are you?\nHi! Nice to meet you.\nGood morning! Have a great day."
+    },
+    {
+      "id": 6,
+      "title": "Interjections of Approval or Praise",
+      "description": "These express approval, appreciation, or admiration. যে Interjection প্রশংসা বা অনুমোদন প্রকাশ করে, তাকে Interjection of Approval বলা হয়।",
+      "examples": "Bravo! You did a great job.\nWell done! I’m proud of you.\nGood! Keep it up."
+    },
+    {
+      "id": 7,
+      "title": "Interjections of Attention",
+      "description": "These are used to call attention or alert someone. যে Interjection মনোযোগ আকর্ষণ বা সতর্ক করার জন্য ব্যবহৃত হয়, তাকে Interjection of Attention বলা হয়।",
+      "examples": "Listen! The teacher is speaking.\nLook! The bus is coming.\nHush! Don’t make noise."
+    },
+    {
+      "id": 8,
+      "title": "Interjections of Disgust or Anger",
+      "description": "These express dislike, anger, or contempt. যে Interjection ঘৃণা, রাগ বা বিরক্তি প্রকাশ করে, তাকে Interjection of Disgust বলা হয়।",
+      "examples": "Ugh! This place smells bad.\nShame! You cheated.\nYuck! The food tastes awful."
+    }
+  ]
+}

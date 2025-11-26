@@ -1,0 +1,65 @@
+{
+  "title": "Articles",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is an Article?",
+      "description": "An article is a word used before a noun to show whether it refers to something specific or general. Article (নির্দিষ্টকরণ পদ) এমন শব্দ যা noun-এর আগে বসে বোঝায় nounটি নির্দিষ্ট না সাধারণ।\nThere are two types of articles: Definite (the) and Indefinite (a, an).",
+      "examples": "A cat is sleeping on the sofa.\nAn apple a day keeps the doctor away.\nThe sun rises in the east."
+    },
+    {
+      "id": 2,
+      "title": "Indefinite Articles (A, An)",
+      "description": "Indefinite Articles (a, an) are used when we talk about something general or not known to the listener. Indefinite Article তখন ব্যবহৃত হয় যখন কোনো কিছু নির্দিষ্ট নয়।",
+      "examples": "I saw a dog in the park. (Not a specific dog)\nShe wants to eat an orange. (Not a specific orange)\nHe bought a book yesterday."
+    },
+    {
+      "id": 3,
+      "title": "When to Use 'A'",
+      "description": "We use 'a' before singular nouns that begin with a consonant sound. 'A' ব্যবহৃত হয় এমন শব্দের আগে যা ব্যঞ্জন ধ্বনিতে শুরু।",
+      "examples": "a boy\na car\na university (starts with vowel letter but consonant sound)\na European country"
+    },
+    {
+      "id": 4,
+      "title": "When to Use 'An'",
+      "description": "We use 'an' before singular nouns that begin with a vowel sound (a, e, i, o, u). 'An' ব্যবহৃত হয় এমন শব্দের আগে যা স্বরধ্বনিতে শুরু।",
+      "examples": "an apple\nan umbrella\nan honest man (starts with consonant letter but vowel sound)\nan hour (starts with consonant letter but silent ‘h’)"
+    },
+    {
+      "id": 5,
+      "title": "Definite Article (The)",
+      "description": "'The' is used before a noun when we talk about something specific or already known. Definite Article 'the' ব্যবহৃত হয় নির্দিষ্ট বা পরিচিত জিনিসের আগে।",
+      "examples": "The sun is bright today.\nI met the teacher you told me about.\nThe car we bought is new.\nThe boy who won the race is my friend."
+    },
+    {
+      "id": 6,
+      "title": "When Not to Use Any Article",
+      "description": "Sometimes we do not use any article before nouns. এটিকে Zero Article বলে। আমরা কোনো article ব্যবহার করি না:\n1. Plural nouns যখন সাধারণভাবে বলা হয়\n2. Uncountable nouns যখন সাধারণভাবে বলা হয়\n3. Proper nouns (ব্যক্তি, স্থান, প্রতিষ্ঠান নাম)",
+      "examples": "I like apples. (not ‘the apples’)\nWater is essential for life.\nDhaka is the capital of Bangladesh.\nChildren love playing outside."
+    },
+    {
+      "id": 7,
+      "title": "Use of Articles with Proper Nouns",
+      "description": "Normally, proper nouns do not take an article. But sometimes we use 'the' when referring to things like rivers, seas, groups of islands, or famous buildings.",
+      "examples": "The Nile is the longest river in the world.\nThe Himalayas are covered with snow.\nThe Taj Mahal is in India.\nThe United States is a powerful country."
+    },
+    {
+      "id": 8,
+      "title": "Special Uses of 'The'",
+      "description": "We use 'the' in some special cases:\n1. When there is only one of something.\n2. When referring to musical instruments.\n3. When talking about a group of people (adjective as noun).\n4. When referring to inventions, directions, or newspapers.",
+      "examples": "The moon looks beautiful tonight.\nShe plays the piano very well.\nThe rich should help the poor.\nThe internet has changed our lives."
+    },
+    {
+      "id": 9,
+      "title": "Articles with Superlative Degrees",
+      "description": "We always use 'the' before the superlative degree of adjectives.",
+      "examples": "He is the best player in the team.\nThis is the most beautiful place I’ve ever seen.\nShe is the tallest girl in the class."
+    },
+    {
+      "id": 10,
+      "title": "Articles in Expressions",
+      "description": "Some common expressions always take a fixed article usage. কিছু নির্দিষ্ট expression আছে যেখানে article সবসময় ব্যবহৃত হয় বা হয় না।",
+      "examples": "in the morning, in the evening\ngo to school, go to bed, go home (no article)\nplay the guitar, play the piano\nin a hurry, in a good mood"
+    }
+  ]
+}

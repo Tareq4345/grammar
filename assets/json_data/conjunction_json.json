@@ -1,0 +1,53 @@
+{
+  "title": "Conjunctions",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is a Conjunction?",
+      "description": "A conjunction is a word used to join words, phrases, or sentences together. Conjunction (সমুচ্চয় অব্যয়) হলো এমন শব্দ যা দুই বা ততোধিক শব্দ, বাক্যাংশ বা বাক্যকে যুক্ত করে।",
+      "examples": "I like tea and coffee.\nHe is poor but honest.\nShe worked hard because she wanted to succeed.\nYou can come if you want."
+    },
+    {
+      "id": 2,
+      "title": "Coordinating Conjunctions",
+      "description": "Coordinating conjunctions join words or groups of words that are of equal importance. Coordinating Conjunction (সমপদসংযোগী অব্যয়) দুটি সমান পদ বা বাক্যাংশ যুক্ত করে। Common ones: for, and, nor, but, or, yet, so.",
+      "examples": "I wanted to go, but it was raining.\nShe is kind and intelligent.\nYou can have tea or coffee.\nHe failed the test, so he tried again."
+    },
+    {
+      "id": 3,
+      "title": "Subordinating Conjunctions",
+      "description": "Subordinating conjunctions join a dependent (subordinate) clause to an independent clause. Subordinating Conjunction (অধঃপদসংযোগী অব্যয়) এমন বাক্য যুক্ত করে যা একটির ওপর নির্ভরশীল।",
+      "examples": "I will call you when I reach home.\nShe didn’t come because she was sick.\nIf it rains, we will stay inside.\nHe worked hard so that he could pass."
+    },
+    {
+      "id": 4,
+      "title": "Correlative Conjunctions",
+      "description": "Correlative conjunctions work in pairs to join equal parts of a sentence. Correlative Conjunction (যুগ্ম সমুচ্চয় অব্যয়) হলো এমন conjunction যা যুগ্মভাবে ব্যবহৃত হয়। Common pairs: either...or, neither...nor, both...and, not only...but also.",
+      "examples": "Either you study hard or you will fail.\nNeither Rahim nor Karim was present.\nBoth the teacher and the students were happy.\nShe is not only smart but also kind."
+    },
+    {
+      "id": 5,
+      "title": "Conjunctive Adverbs",
+      "description": "Conjunctive adverbs are used to connect two independent clauses and show relationships like contrast, cause, or result. Conjunctive Adverb (সংযোজক ক্রিয়া বিশেষণ) দুটি স্বতন্ত্র বাক্য যুক্ত করে। Common ones: however, therefore, moreover, consequently, meanwhile, otherwise.",
+      "examples": "He was tired; however, he finished his work.\nShe studied hard; therefore, she passed the exam.\nThe food was delicious; moreover, it was cheap.\nHurry up; otherwise, we’ll miss the bus."
+    },
+    {
+      "id": 6,
+      "title": "Compound Conjunctions",
+      "description": "Compound conjunctions consist of more than one word but act as a single conjunction. Compound Conjunction (যৌগিক সমুচ্চয় অব্যয়) হলো এমন অব্যয় যা একাধিক শব্দে গঠিত হলেও একসাথে কাজ করে।",
+      "examples": "As soon as he arrived, it started raining.\nIn order that we may succeed, we must work hard.\nEven though it was late, she kept studying.\nSo that everyone can understand, speak slowly."
+    },
+    {
+      "id": 7,
+      "title": "Conjunctions Showing Contrast",
+      "description": "These conjunctions express contrast between two ideas. যে conjunction বিপরীত ভাব প্রকাশ করে, তাদেরকে Contrast Conjunction বলা হয়।",
+      "examples": "He is rich, but he is not happy.\nAlthough it was raining, they went out.\nWhile I like coffee, my brother prefers tea.\nEven though he tried hard, he couldn’t win."
+    },
+    {
+      "id": 8,
+      "title": "Conjunctions Showing Reason and Result",
+      "description": "These show cause and effect between two ideas. যে conjunction কারণ ও ফলাফল নির্দেশ করে, তাদেরকে Reason এবং Result Conjunction বলা হয়।",
+      "examples": "She was tired because she worked all day.\nHe didn’t come, as he was sick.\nIt was raining, so we stayed home.\nHe studied hard; therefore, he succeeded."
+    }
+  ]
+}

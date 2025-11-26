@@ -1,0 +1,59 @@
+{
+  "title": "Adverbs",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is an Adverb?",
+      "description": "An adverb is a word that modifies a verb, adjective, or another adverb. Adverb (ক্রিয়া বিশেষণ) হলো এমন শব্দ যা কোনো verb, adjective বা অন্য adverb-এর গুণ বা অবস্থা প্রকাশ করে।",
+      "examples": "He runs fast.\nShe speaks softly.\nThe movie ended very quickly.\nIt is extremely hot today."
+    },
+    {
+      "id": 2,
+      "title": "Types of Adverbs",
+      "description": "Adverbs are of many types based on their function. নিচে বিভিন্ন প্রকার adverb দেওয়া হলো:",
+      "examples": "Adverb of Manner (ভঙ্গি): slowly, quickly, happily\nAdverb of Place (স্থান): here, there, outside\nAdverb of Time (সময়): now, then, today, yesterday\nAdverb of Frequency (বারংবারতা): always, often, never\nAdverb of Degree (পরিমাণ): very, too, quite, enough\nInterrogative Adverb (প্রশ্নবাচক): when, where, why, how"
+    },
+    {
+      "id": 3,
+      "title": "Adverb of Manner",
+      "description": "Shows how an action is done. Adverb of Manner বোঝায় কোনো কাজ কীভাবে সম্পন্ন হয়।",
+      "examples": "He speaks politely.\nShe danced beautifully.\nThey worked hard."
+    },
+    {
+      "id": 4,
+      "title": "Adverb of Time",
+      "description": "Tells when an action happened. Adverb of Time বোঝায় কাজ কখন হয়েছে।",
+      "examples": "I will call you tomorrow.\nHe came early.\nShe visited us yesterday."
+    },
+    {
+      "id": 5,
+      "title": "Adverb of Place",
+      "description": "Tells where an action happened. Adverb of Place কাজ কোথায় হয়েছে তা বোঝায়।",
+      "examples": "Please sit here.\nThe children are playing outside.\nHe looked everywhere for his key."
+    },
+    {
+      "id": 6,
+      "title": "Adverb of Frequency",
+      "description": "Tells how often something happens. Adverb of Frequency কাজ কতবার ঘটে তা বোঝায়।",
+      "examples": "He always wakes up early.\nShe often goes for a walk.\nI rarely watch TV."
+    },
+    {
+      "id": 7,
+      "title": "Adverb of Degree",
+      "description": "Shows the intensity or degree of an action or adjective. Adverb of Degree বোঝায় কোনো কাজ বা গুণের মাত্রা।",
+      "examples": "She is very beautiful.\nHe almost finished the task.\nThe water is too hot."
+    },
+    {
+      "id": 8,
+      "title": "Interrogative Adverbs",
+      "description": "Used to ask questions about manner, place, time, or reason. Interrogative Adverb প্রশ্ন করার জন্য ব্যবহৃত হয়।",
+      "examples": "When will you come?\nWhere are you going?\nWhy are you late?\nHow did you solve it?"
+    },
+    {
+      "id": 9,
+      "title": "Formation of Adverbs",
+      "description": "Many adverbs are formed by adding '-ly' to adjectives. অনেক adverb তৈরি হয় adjective-এর শেষে '-ly' যোগ করে।",
+      "examples": "quick → quickly\nhappy → happily\nslow → slowly\nangry → angrily"
+    }
+  ]
+}

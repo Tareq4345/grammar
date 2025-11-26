@@ -1,0 +1,65 @@
+{
+  "title": "Pronouns",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is a Pronoun?",
+      "description": "A pronoun is a word used instead of a noun to avoid repetition.\n Pronoun (সর্বনাম) হলো এমন শব্দ যা বিশেষ্যের পরিবর্তে ব্যবহৃত হয় যাতে একই নাম বারবার না বলতে হয়।",
+      "examples": "He is my friend. (Here 'He' replaces 'Rahim')\nThey are playing football. (replaces names of people)\nIt is raining. ('It' replaces the weather condition)\nWe are happy. (replaces a group including the speaker)"
+    },
+    {
+      "id": 2,
+      "title": "Personal Pronouns",
+      "description": "Personal pronouns refer to specific people or things.\n Personal Pronoun (ব্যক্তিবাচক সর্বনাম) এমন সর্বনাম যা ব্যক্তি বা বস্তুকে বোঝায়।",
+      "examples": "I am a student.\nYou are my best friend.\nHe works hard every day.\nShe loves reading books.\nIt is a beautiful flower.\nWe are going to school.\nThey are watching a movie."
+    },
+    {
+      "id": 3,
+      "title": "Possessive Pronouns",
+      "description": "Possessive pronouns show ownership or possession.\n Possessive Pronoun (অধিকারবাচক সর্বনাম) এমন সর্বনাম যা কোনো কিছুর মালিকানা প্রকাশ করে।",
+      "examples": "This book is mine.\nThat pen is yours.\nThese shoes are hers.\nThe red car is ours.\nThat house is theirs."
+    },
+    {
+      "id": 4,
+      "title": "Reflexive Pronouns",
+      "description": "Reflexive pronouns are used when the subject and the object of a verb are the same person.\n Reflexive Pronoun (আত্মবাচক সর্বনাম) হলো যখন কর্তা ও কর্ম একই ব্যক্তি বা বস্তু।",
+      "examples": "I hurt myself.\nHe introduced himself.\nShe prepared herself for the test.\nThey enjoyed themselves at the party.\nWe taught ourselves to code."
+    },
+    {
+      "id": 5,
+      "title": "Demonstrative Pronouns",
+      "description": "Demonstrative pronouns point to specific things or people.\n Demonstrative Pronoun (নির্দেশক সর্বনাম) এমন সর্বনাম যা কোনো ব্যক্তি বা বস্তুকে নির্দেশ করে।",
+      "examples": "This is my book.\nThat is your pen.\nThese are my friends.\nThose are mango trees."
+    },
+    {
+      "id": 6,
+      "title": "Interrogative Pronouns",
+      "description": "Interrogative pronouns are used to ask questions.\n Interrogative Pronoun (প্রশ্নবাচক সর্বনাম) হলো প্রশ্ন করার জন্য ব্যবহৃত সর্বনাম।",
+      "examples": "Who is knocking at the door?\nWhom did you meet yesterday?\nWhose bag is this?\nWhat is your name?\nWhich color do you like?"
+    },
+    {
+      "id": 7,
+      "title": "Relative Pronouns",
+      "description": "Relative pronouns connect a clause or phrase to a noun or pronoun.\n Relative Pronoun (সম্পর্কবাচক সর্বনাম) দুটি বাক্য বা clause কে যুক্ত করে।",
+      "examples": "The boy who is reading is my brother.\nThis is the book that I bought yesterday.\nShe met a man whose car was stolen.\nI know the place where he lives.\nThat’s the reason why I left early."
+    },
+    {
+      "id": 8,
+      "title": "Indefinite Pronouns",
+      "description": "Indefinite pronouns refer to people or things in a general way, not specifically.\n Indefinite Pronoun (অনির্দিষ্ট সর্বনাম) এমন সর্বনাম যা কোনো নির্দিষ্ট ব্যক্তি বা বস্তুকে নির্দেশ করে না।",
+      "examples": "Someone is at the door.\nEverybody loves chocolate.\nNothing is impossible.\nEach of us has a role to play.\nFew know the truth."
+    },
+    {
+      "id": 9,
+      "title": "Distributive Pronouns",
+      "description": "Distributive pronouns refer to members of a group separately, one at a time.\n Distributive Pronoun (বন্টনবাচক সর্বনাম) এমন সর্বনাম যা একে একে প্রতিটি সদস্যকে বোঝায়।",
+      "examples": "Each of the students got a prize.\nEither of the roads will take you there.\nNeither of the boys is absent."
+    },
+    {
+      "id": 10,
+      "title": "Reciprocal Pronouns",
+      "description": "Reciprocal pronouns express a mutual action or relationship.\n Reciprocal Pronoun (পারস্পরিক সর্বনাম) বোঝায় একে অপরের সাথে সম্পর্ক বা কাজ।",
+      "examples": "They love each other.\nWe should help one another."
+    }
+  ]
+}

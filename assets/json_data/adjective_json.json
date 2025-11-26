@@ -1,0 +1,53 @@
+{
+  "title": "Adjectives",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is an Adjective?",
+      "description": "An adjective is a word that describes or modifies a noun or pronoun. Adjective (বিশেষণ) হলো এমন শব্দ যা কোনো noun বা pronoun-এর গুণ, অবস্থা, পরিমাণ বা সংখ্যা বোঝায়।",
+      "examples": "She is a kind girl.\nThis is a beautiful flower.\nThe water is cold.\nHe is an honest man."
+    },
+    {
+      "id": 2,
+      "title": "Types of Adjectives",
+      "description": "There are different types of adjectives based on their use. Adjective-এর বিভিন্ন প্রকারভেদ রয়েছে, যেমন –",
+      "examples": "Descriptive Adjective (বর্ণনামূলক): tall, short, kind\nQuantitative Adjective (পরিমাণবাচক): some, many, few\nDemonstrative Adjective (নির্দেশক): this, that, these, those\nPossessive Adjective (অধিকারবাচক): my, your, his, her, their\nInterrogative Adjective (প্রশ্নবাচক): which, what, whose\nNumeral Adjective (সংখ্যাবাচক): one, two, first, second"
+    },
+    {
+      "id": 3,
+      "title": "Descriptive Adjectives",
+      "description": "These describe quality or characteristic of a noun. Descriptive Adjective noun-এর গুণ বা বৈশিষ্ট্য প্রকাশ করে।",
+      "examples": "a brave soldier\na red car\na tall building\na smart student"
+    },
+    {
+      "id": 4,
+      "title": "Quantitative Adjectives",
+      "description": "They indicate quantity or amount. Quantitative Adjective কোনো কিছু কতটুকু বা কত বোঝায়।",
+      "examples": "He has some money.\nThere is little water in the glass.\nI have enough time."
+    },
+    {
+      "id": 5,
+      "title": "Demonstrative Adjectives",
+      "description": "They point out specific nouns. Demonstrative Adjective নির্দিষ্ট noun নির্দেশ করে।",
+      "examples": "This book is mine.\nThat car is new.\nThese apples are sweet.\nThose boys are playing."
+    },
+    {
+      "id": 6,
+      "title": "Possessive Adjectives",
+      "description": "They show ownership or possession. Possessive Adjective মালিকানা বোঝায়।",
+      "examples": "My house is big.\nHer dress is red.\nTheir school is far away."
+    },
+    {
+      "id": 7,
+      "title": "Interrogative Adjectives",
+      "description": "Used to ask questions about nouns. Interrogative Adjective প্রশ্নবাচকভাবে noun বোঝায়।",
+      "examples": "Which book do you want?\nWhat color is your bag?\nWhose pen is this?"
+    },
+    {
+      "id": 8,
+      "title": "Degrees of Comparison",
+      "description": "Adjectives change their form to show comparison between two or more things. Adjective দ্বারা তুলনা বোঝাতে তিনটি degree ব্যবহৃত হয়: Positive, Comparative, Superlative.",
+      "examples": "Positive: tall\nComparative: taller\nSuperlative: tallest\nHe is taller than his brother.\nMount Everest is the highest mountain."
+    }
+  ]
+}

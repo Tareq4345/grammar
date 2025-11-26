@@ -1,0 +1,47 @@
+{
+  "title": "Use of Prepositions",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is a Preposition?",
+      "description": "A preposition is a word that shows the relationship between a noun or pronoun and other words in a sentence. Preposition (অব্যয়/প্রিপোজিশন) হলো এমন শব্দ যা বিশেষ্য বা সর্বনামকে বাক্যের অন্যান্য অংশের সাথে সম্পর্কিত করে।",
+      "examples": "in, on, at, by, for, with, about, under, over, between"
+    },
+    {
+      "id": 2,
+      "title": "Preposition of Time – at, on, in",
+      "description": "‘At’ is used for exact time, ‘on’ for days and dates, and ‘in’ for months, years, or longer periods.\n‘At’ ব্যবহার হয় নির্দিষ্ট সময় বোঝাতে, ‘on’ দিন বা তারিখ বোঝাতে, এবং ‘in’ মাস, বছর বা সময়কাল বোঝাতে।",
+      "examples": "at 5 o’clock\non Monday\nin 2025"
+    },
+    {
+      "id": 3,
+      "title": "Preposition of Place – in, on, at",
+      "description": "‘In’ is used for enclosed areas, ‘on’ for surfaces, and ‘at’ for specific points.\n‘In’ বন্ধ জায়গা বোঝাতে, ‘on’ পৃষ্ঠ বোঝাতে, এবং ‘at’ নির্দিষ্ট স্থান বোঝাতে ব্যবহৃত হয়।",
+      "examples": "in the room\non the table\nat the station"
+    },
+    {
+      "id": 4,
+      "title": "Preposition of Direction – to, into, onto",
+      "description": "‘To’ indicates movement toward a place, ‘into’ means entering a place, and ‘onto’ means moving to the surface of something.\n‘To’ কোনো স্থানের দিকে গমন বোঝায়, ‘into’ কোনো জায়গার ভিতরে প্রবেশ বোঝায়, এবং ‘onto’ কোনো পৃষ্ঠের ওপর গমন বোঝায়।",
+      "examples": "go to school\njump into the pool\nclimb onto the roof"
+    },
+    {
+      "id": 5,
+      "title": "Preposition with People and Things",
+      "description": "Certain verbs, adjectives, and nouns take specific prepositions.\nকিছু ক্রিয়া, বিশেষণ ও বিশেষ্য নির্দিষ্ট প্রিপোজিশনের সাথে ব্যবহৃত হয়।",
+      "examples": "good at math\ninterested in music\ndepend on someone"
+    },
+    {
+      "id": 6,
+      "title": "Preposition after Verbs",
+      "description": "Some verbs are always followed by particular prepositions.\nকিছু ক্রিয়ার পরে নির্দিষ্ট প্রিপোজিশন ব্যবহৃত হয়।",
+      "examples": "listen to music\nbelieve in God\nlook at the picture\nwait for the bus"
+    },
+    {
+      "id": 7,
+      "title": "Common Mistakes with Prepositions",
+      "description": "Learners often confuse similar prepositions. Understanding their correct use is important.\nশিক্ষার্থীরা প্রায়ই একই ধরনের প্রিপোজিশন নিয়ে বিভ্রান্ত হয়, তাই সঠিক ব্যবহার জানা জরুরি।",
+      "examples": "Incorrect: He is good in English. → Correct: He is good at English.\nIncorrect: She discussed about it. → Correct: She discussed it."
+    }
+  ]
+}

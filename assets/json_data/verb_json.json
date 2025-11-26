@@ -1,0 +1,53 @@
+{
+  "title": "Verbs",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is a Verb?",
+      "description": "A verb is a word that expresses an action, occurrence, or state of being. Verb (ক্রিয়া) হলো এমন শব্দ যা কোনো কাজ, ঘটনা বা অবস্থাকে প্রকাশ করে।",
+      "examples": "She runs every morning.\nHe eats an apple.\nThey are sleeping now.\nI write stories.\nWe think before we act.\nHe is a teacher.\nI have a book.\nShe does her homework."
+    },
+    {
+      "id": 2,
+      "title": "Action Verbs",
+      "description": "Action verbs express physical or mental actions performed by the subject. যে ক্রিয়াগুলো কোনো ব্যক্তি বা প্রাণী দ্বারা সম্পন্ন হয়, তাদেরকে Action Verb বলা হয়।",
+      "examples": "He runs fast.\nShe jumps over the wall.\nI write a letter.\nThey read books.\nWe sing a song.\nHe thinks deeply.\nThe kids play football."
+    },
+    {
+      "id": 3,
+      "title": "Transitive Verbs",
+      "description": "Transitive verbs require an object to complete their meaning. They act upon something or someone. যে ক্রিয়ার পর কোনো বস্তু বা ব্যক্তি প্রয়োজন, তাকে Transitive Verb বলা হয়।",
+      "examples": "She kicked the ball (here ball is an object).\nHe wrote a letter (object).\nI sent a message (object).\nThey bought a car (object).\nWe made a cake (object).\nShe painted a picture (object)."
+    },
+    {
+      "id": 4,
+      "title": "Intransitive Verbs",
+      "description": "Intransitive verbs do not require an object. They express a complete action on their own. যে ক্রিয়ার জন্য কোনো বস্তু প্রয়োজন হয় না, তাকে Intransitive Verb বলা হয়।",
+      "examples": "He sleeps well.\nThey run every day.\nShe goes to school.\nThe baby cried.\nThe sun rises in the east.\nHe fell suddenly."
+    },
+    {
+      "id": 5,
+      "title": "Auxiliary Verbs",
+      "description": "Auxiliary verbs help the main verb to form different tenses, voices, or moods. যে ক্রিয়াগুলো প্রধান ক্রিয়াকে বিভিন্ন কাল, রূপ বা ধরনের সাথে যুক্ত করতে সাহায্য করে, তাদেরকে Auxiliary Verb বলা হয়।",
+      "examples": "She is reading a book.\nThey have finished their work.\nI do not like tea.\nHe will go tomorrow.\nWe shall see you soon.\nYou can do it.\nHe may come today.\nThey must obey the rules."
+    },
+    {
+      "id": 6,
+      "title": "Modal Verbs",
+      "description": "Modal verbs express ability, possibility, permission, or obligation. Modal verbs are a type of auxiliary verb. যে ক্রিয়াগুলো ক্ষমতা, সম্ভাবনা, অনুমতি বা বাধ্যবাধকতা প্রকাশ করে, তাদের Modal Verb বলা হয়।",
+      "examples": "I can swim.\nHe could run fast when he was young.\nYou may enter the room.\nIt might rain today.\nWe shall help you.\nYou should study now.\nShe will call you later.\nI would like some water.\nYou must wear a seatbelt."
+    },
+    {
+      "id": 7,
+      "title": "Phrasal Verbs",
+      "description": "Phrasal verbs are combinations of a verb and one or more particles (prepositions or adverbs) that together have a specific meaning. Verb + Particle = Phrasal Verb. যেসব ক্রিয়া ও একটি বা একাধিক particle (preposition বা adverb) মিলে নতুন অর্থ প্রকাশ করে, তাদেরকে Phrasal Verb বলা হয়।",
+      "examples": "He gave up smoking. (stop)\nShe looks after her mother. (take care of)\nI ran into an old friend. (meet by chance)\nThe plane took off. (start flying)\nHe put on his jacket. (wear)\nThe car broke down. (stopped working)"
+    },
+    {
+      "id": 8,
+      "title": "Regular and Irregular Verbs",
+      "description": "Regular verbs form their past tense and past participle by adding '-ed', while irregular verbs do not follow this rule. নিয়মিত ক্রিয়া (Regular Verb) - অতীত কাল '-ed' যোগ করে তৈরি হয়, অনিয়মিত ক্রিয়া (Irregular Verb) - নিয়ম অনুসরণ করে না।",
+      "examples": "Regular: walk - walked - walked\nRegular: play - played - played\nIrregular: go - went - gone\nIrregular: see - saw - seen\nIrregular: eat - ate - eaten\nIrregular: take - took - taken"
+    }
+  ]
+}

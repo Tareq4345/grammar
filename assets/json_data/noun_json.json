@@ -1,0 +1,35 @@
+{
+  "title": "Nouns",
+  "topics": [
+    {
+      "id": 1,
+      "title": "What is a Common Noun?",
+      "description": "A common noun is the general name of a person, place, thing, or idea. It does not refer to any specific one and usually starts with a small letter (unless it begins a sentence).\n\nCommon noun মানে হলো এমন নাম যা কোনো ব্যক্তি, স্থান, প্রাণী, বস্তু বা চিন্তার সাধারণ নাম বোঝায়, নির্দিষ্ট নয়।",
+      "examples": "ছাত্র (student)\tনদী (river)\tপাখি (bird)\tভালোবাসা (love)"
+    },
+    {
+      "id": 2,
+      "title": "What is a Proper Noun?",
+      "description": "A proper noun is the specific name of a person, place, or thing. It always begins with a capital letter, no matter where it appears in a sentence.\n\nProper Noun (বিশেষ্য নাম) — নির্দিষ্ট ব্যক্তি, স্থান, বস্তু, প্রাণী বা প্রতিষ্ঠানের নাম বোঝায়। Common Noun সাধারণ নাম, আর Proper Noun নির্দিষ্ট নাম বোঝায়।",
+      "examples": "Tarek, Jannat, Elon Musk, Abraham Lincoln, Dhaka, London, Bangladesh, Eiffel Tower, iPhone, Facebook, Quran, Titan"
+    },
+    {
+      "id": 3,
+      "title": "What is a Collective Noun?",
+      "description": "A collective noun is a word that refers to a group of people, animals, or things considered as one unit.\n\nযে বিশেষ্য দ্বারা একাধিক ব্যক্তি, প্রাণী, বস্তু বা জিনিসকে একত্রে একটি সমষ্টি বা দল হিসেবে বোঝানো হয়, তাকে Collective Noun বলে।",
+      "examples": "team, class, jury, family, herd (of cows), flock (of birds), pack (of wolves)\nbunch (of keys)\nset (of tools)"
+    },
+    {
+      "id": 4,
+      "title": "What is an Abstract Noun?",
+      "description": "An abstract noun names feelings, qualities, ideas, or states — things you cannot see or touch, only feel or think about.\n\nযে বিশেষ্য কোনো ভাব, গুণ, অবস্থা বা চিন্তা প্রকাশ করে কিন্তু চোখে দেখা যায় না, ছোঁয়া যায় না, শুধু অনুভব করা যায়, তাকে Abstract Noun বলে।",
+      "examples": "love, happiness, fear, honesty, truth, freedom, kindness"
+    },
+    {
+      "id": 5,
+      "title": "What is a Material Noun?",
+      "description": "A material noun names substances or materials from which things are made. They are physical things that you can touch or see.\n\nযে বিশেষ্য কোনো পদার্থ, উপাদান বা বস্তু বোঝায়, যা দিয়ে অন্য জিনিস তৈরি করা যায়, তাকে Material Noun (দ্রব্যবাচক বিশেষ্য) বলে।",
+      "examples": "gold, silver, iron, wood, cotton, water, sugar, milk"
+    }
+  ]
+}
